@@ -1,7 +1,7 @@
 import { GoogleGenAI } from "@google/genai";
 
 const MODEL_NAME = "gemini-2.5-flash";
-const API_KEY = "AIzaSyCAFiklp2JbxWnHRjT4xLhW5aQgGy6378I";
+const API_KEY = "AIzaSyCBU85smC7lGru_-z5gVHk0DH9lzcZaGIQ";
 
 async function runChat(prompt, retries = 3) {
   const ai = new GoogleGenAI({ apiKey: API_KEY });
